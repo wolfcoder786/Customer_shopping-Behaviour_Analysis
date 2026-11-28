@@ -120,4 +120,4 @@ An interactive dashboard (`Customer_Shopping_Behaviour.pbix`) visualising the ke
 
 **Sadiq Irfan Alam**
 B.Tech CSE, KIIT University, Bhubaneswar
-GitHub: [@your-username](https://github.com/your-username) · LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
+GitHub: [@wolfcoder786](https://github.com/wolfcoder786) · LinkedIn: [Sadiq Irfan Alam](https://www.linkedin.com/in/sadiq-irfan-alam-206404259/)
